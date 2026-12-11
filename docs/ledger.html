@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upstox Smallcap Engine — Holdings &amp; Daily Activity</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #0b1220;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #2563eb;
+      --green: #22c55e;
+      --red: #ef4444;
+      --amber: #f59e0b;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 1.5rem;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    h1 { margin: 0; font-size: 1.35rem; }
+    .sub { color: var(--muted); font-size: 0.88rem; margin-top: 0.2rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+    input, button, a.btn {
+      padding: 0.55rem 0.8rem;
+      border-radius: 8px;
+      border: 1px solid #475569;
+      background: var(--panel-2);
+      color: var(--text);
+      font-size: 0.85rem;
+      text-decoration: none;
+    }
+    button, a.btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+    .kpi {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1rem;
+    }
+    .kpi .label { font-size: 0.78rem; color: var(--muted); }
+    .kpi .val { font-size: 1.15rem; font-weight: 700; margin-top: 0.25rem; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      margin-bottom: 1.25rem;
+    }
+    .card h2 { margin: 0 0 0.75rem; font-size: 1.05rem; }
+    .activity-list { display: grid; gap: 0.55rem; }
+    .act-item {
+      background: var(--panel-2);
+      border: 1px solid #263449;
+      border-radius: 8px;
+      padding: 0.7rem 0.85rem;
+      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .buy { background: rgba(34, 197, 94, 0.16); color: var(--green); }
+    .sell { background: rgba(239, 68, 68, 0.16); color: var(--red); }
+    .info { background: rgba(245, 158, 11, 0.16); color: var(--amber); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.65rem;
+      border-bottom: 1px solid #2b3a50;
+      white-space: nowrap;
+    }
+    th { color: var(--muted); font-weight: 600; background: var(--panel-2); }
+    .pos { color: var(--green); font-weight: 600; }
+    .neg { color: var(--red); font-weight: 600; }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1>Upstox Smallcap Ledger — Holdings &amp; Daily Activity</h1>
+        <div id="metaSub" class="sub">Loading ledger from GitHub...</div>
+      </div>
+      <div class="controls">
+        <input id="owner" type="text" value="hathmic-beep" size="12" />
+        <input id="repo" type="text" value="smallcap.multibagger.live-11DEC2026-upstox" size="34" />
+        <button id="refreshBtn" type="button">Refresh Ledger</button>
+        <a class="btn primary" href="index.html">Token Trigger</a>
+      </div>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><div class="label">Latest NAV</div><div id="kpiNav" class="val">—</div></div>
+      <div class="kpi"><div class="label">Invested Value</div><div id="kpiInvested" class="val">—</div></div>
+      <div class="kpi"><div class="label">Available Cash</div><div id="kpiCash" class="val">—</div></div>
+      <div class="kpi"><div class="label">Unrealized P&amp;L</div><div id="kpiUnreal" class="val">—</div></div>
+      <div class="kpi"><div class="label">Open Holdings</div><div id="kpiCount" class="val">0</div></div>
+      <div class="kpi"><div class="label">Last Ledger Date</div><div id="kpiDate" class="val">—</div></div>
+    </div>
+
+    <div class="card">
+      <h2 id="todayTitle">Latest Session Activity (Buys / Sells / Stops)</h2>
+      <div id="todayActivity" class="activity-list">Loading...</div>
+    </div>
+
+    <div class="card">
+      <h2>Currently Held Stocks (Open Book)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Buy Date</th>
+              <th>Shares</th>
+              <th>Buy Price</th>
+              <th>Last Price</th>
+              <th>High Watermark</th>
+              <th>25% Trail Stop</th>
+              <th>Invested Cost</th>
+              <th>Market Value</th>
+              <th>Unrealized P&amp;L</th>
+              <th>Return %</th>
+            </tr>
+          </thead>
+          <tbody id="holdingsBody">
+            <tr><td colspan="11" class="muted">Loading holdings...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Completed Trades (Sells &amp; Exits)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Symbol</th>
+              <th>Buy Date</th>
+              <th>Sell Date</th>
+              <th>Days Held</th>
+              <th>Buy Price</th>
+              <th>Sell Price</th>
+              <th>Net P&amp;L</th>
+              <th>Return %</th>
+              <th>Reason</th>
+            </tr>
+          </thead>
+          <tbody id="closedBody">
+            <tr><td colspan="9" class="muted">Loading closed trades...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Recent Order Audit Log</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Side</th>
+              <th>Symbol</th>
+              <th>Shares</th>
+              <th>Mode / Status</th>
+            </tr>
+          </thead>
+          <tbody id="auditBody">
+            <tr><td colspan="5" class="muted">Loading order audit...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const fmtINR = (n) => "₹" + Number(n || 0).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const fmtNum = (n) => Number(n || 0).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+    async function loadLedgerJson() {
+      const owner = document.getElementById("owner").value.trim();
+      const repo = document.getElementById("repo").value.trim();
+      const metaSub = document.getElementById("metaSub");
+      const url = `https://raw.githubusercontent.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/main/upstox_paper_ledger.json?t=${Date.now()}`;
+
+      metaSub.textContent = `Fetching ${owner}/${repo} (main: upstox_paper_ledger.json)...`;
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status} fetching upstox_paper_ledger.json`);
+      }
+      return res.json();
+    }
+
+    function renderLedger(data) {
+      const navHist = Array.isArray(data.nav_history) ? data.nav_history : [];
+      const latestNavRow = navHist.length ? navHist[navHist.length - 1] : null;
+      const lastDate = data.last_run_date || (latestNavRow ? latestNavRow.Date : "N/A");
+      const openBook = data.open_book && typeof data.open_book === "object" ? data.open_book : {};
+      const closedTrades = Array.isArray(data.closed_trades) ? data.closed_trades : [];
+      const orderAudit = Array.isArray(data.order_audit) ? data.order_audit : [];
+
+      let totalCost = 0;
+      let totalMkt = 0;
+      const holdingsRows = Object.entries(openBook)
+        .sort(([a], [b]) => a.localeCompare(b))
+        .map(([sym, pos]) => {
+          const shares = Number(pos.shares || 0);
+          const buyPx = Number(pos.buy_px || 0);
+          const lastPx = Number(pos.last_px ?? buyPx);
+          const hwm = Number(pos.high_watermark ?? lastPx);
+          const trailStop = hwm * 0.75;
+          const cost = Number(pos.total_cost || shares * buyPx);
+          const mkt = shares * lastPx;
+          const pnl = mkt - cost;
+          const retPct = cost > 0 ? ((mkt / cost) - 1) * 100 : 0;
+          totalCost += cost;
+          totalMkt += mkt;
+          return { sym, pos, shares, buyPx, lastPx, hwm, trailStop, cost, mkt, pnl, retPct };
+        });
+
+      const unrealPnl = totalMkt - totalCost;
+      const navVal = latestNavRow ? Number(latestNavRow.NAV) : (Number(data.cash_balance || 0) + totalMkt);
+      const cashVal = latestNavRow ? Number(latestNavRow.Cash) : Number(data.cash_balance || 0);
+      const invVal = latestNavRow ? Number(latestNavRow.Invested) : totalMkt;
+
+      document.getElementById("metaSub").textContent =
+        `Last run: ${lastDate} | Turnover: ${fmtINR(data.cumulative_turnover)} | Circuit holds: ${data.circuit_holds || 0}`;
+      document.getElementById("kpiNav").textContent = fmtINR(navVal);
+      document.getElementById("kpiInvested").textContent = fmtINR(invVal);
+      document.getElementById("kpiCash").textContent = fmtINR(cashVal);
+
+      const kpiUnreal = document.getElementById("kpiUnreal");
+      kpiUnreal.textContent = `${unrealPnl >= 0 ? "+" : ""}${fmtINR(unrealPnl)}`;
+      kpiUnreal.className = "val " + (unrealPnl >= 0 ? "pos" : "neg");
+
+      document.getElementById("kpiCount").textContent = String(holdingsRows.length);
+      document.getElementById("kpiDate").textContent = String(lastDate);
+
+      // Today's / Latest Session Activity
+      document.getElementById("todayTitle").textContent = `Latest Session Activity (${lastDate}) — Buys, Sells & Stops`;
+      const todayBox = document.getElementById("todayActivity");
+      const todayBuys = holdingsRows.filter(h => h.pos.buy_date === lastDate);
+      const todaySells = closedTrades.filter(t => t.SellDate === lastDate);
+      const todayAudit = orderAudit.filter(a => a.Date === lastDate);
+
+      const items = [];
+      for (const b of todayBuys) {
+        items.push(`<div class="act-item"><div><span class="badge buy">BOUGHT</span> <strong>${b.sym}</strong> — ${b.shares} shares @ ₹${fmtNum(b.buyPx)} (Cost: ${fmtINR(b.cost)})</div><div class="muted">${lastDate}</div></div>`);
+      }
+      for (const s of todaySells) {
+        const cls = Number(s.NetPnL) >= 0 ? "pos" : "neg";
+        items.push(`<div class="act-item"><div><span class="badge sell">SOLD</span> <strong>${s.Ticker}</strong> — Buy ₹${fmtNum(s.BuyPx)} → Sell ₹${fmtNum(s.SellPx)} (<span class="${cls}">${Number(s.NetPnL) >= 0 ? "+" : ""}${fmtINR(s.NetPnL)} / ${s.ReturnPct}%</span>) · ${s.Reason}</div><div class="muted">${s.SellDate}</div></div>`);
+      }
+      if (!items.length && todayAudit.length) {
+        for (const a of todayAudit) {
+          const bClass = a.Side === "BUY" ? "buy" : "sell";
+          items.push(`<div class="act-item"><div><span class="badge ${bClass}">${a.Side}</span> <strong>${a.Symbol}</strong> — ${a.Shares} shares · Mode: ${a.Audit?.mode || "RECORDED"}</div><div class="muted">${a.Date}</div></div>`);
+        }
+      }
+      if (!items.length) {
+        const dChange = navHist.length >= 2
+          ? Number(navHist[navHist.length - 1].NAV) - Number(navHist[navHist.length - 2].NAV)
+          : 0;
+        items.push(`<div class="act-item"><div><span class="badge info">NO NEW BUY/SELL</span> No entry or exit trades executed on <strong>${lastDate}</strong>. Existing ${holdingsRows.length} open holdings were marked to market (daily NAV delta: <span class="${dChange >= 0 ? "pos" : "neg"}">${dChange >= 0 ? "+" : ""}${fmtINR(dChange)}</span>).</div><div class="muted">${lastDate}</div></div>`);
+      }
+      todayBox.innerHTML = items.join("");
+
+      // Open Holdings Table
+      const hBody = document.getElementById("holdingsBody");
+      if (!holdingsRows.length) {
+        hBody.innerHTML = `<tr><td colspan="11" class="muted">No open positions in open_book.</td></tr>`;
+      } else {
+        hBody.innerHTML = holdingsRows.map(r => {
+          const cls = r.pnl >= 0 ? "pos" : "neg";
+          return `<tr>
+            <td><strong>${r.sym}</strong></td>
+            <td>${r.pos.buy_date || "—"}</td>
+            <td>${r.shares}</td>
+            <td>₹${fmtNum(r.buyPx)}</td>
+            <td>₹${fmtNum(r.lastPx)}</td>
+            <td>₹${fmtNum(r.hwm)}</td>
+            <td>₹${fmtNum(r.trailStop)}</td>
+            <td>${fmtINR(r.cost)}</td>
+            <td>${fmtINR(r.mkt)}</td>
+            <td class="${cls}">${r.pnl >= 0 ? "+" : ""}${fmtINR(r.pnl)}</td>
+            <td class="${cls}">${r.retPct >= 0 ? "+" : ""}${r.retPct.toFixed(2)}%</td>
+          </tr>`;
+        }).join("");
+      }
+
+      // Closed Trades Table
+      const cBody = document.getElementById("closedBody");
+      if (!closedTrades.length) {
+        cBody.innerHTML = `<tr><td colspan="9" class="muted">No closed trades yet.</td></tr>`;
+      } else {
+        cBody.innerHTML = [...closedTrades].reverse().map(t => {
+          const pnl = Number(t.NetPnL || 0);
+          const cls = pnl >= 0 ? "pos" : "neg";
+          return `<tr>
+            <td><strong>${t.Ticker}</strong></td>
+            <td>${t.BuyDate}</td>
+            <td>${t.SellDate}</td>
+            <td>${t.DaysHeld ?? "—"}</td>
+            <td>₹${fmtNum(t.BuyPx)}</td>
+            <td>₹${fmtNum(t.SellPx)}</td>
+            <td class="${cls}">${pnl >= 0 ? "+" : ""}${fmtINR(pnl)}</td>
+            <td class="${cls}">${Number(t.ReturnPct || 0).toFixed(2)}%</td>
+            <td>${t.Reason || "—"}</td>
+          </tr>`;
+        }).join("");
+      }
+
+      // Order Audit Table
+      const aBody = document.getElementById("auditBody");
+      if (!orderAudit.length) {
+        aBody.innerHTML = `<tr><td colspan="5" class="muted">No order audit entries recorded yet.</td></tr>`;
+      } else {
+        aBody.innerHTML = [...orderAudit].reverse().slice(0, 50).map(a => {
+          const mode = a.Audit?.mode || (a.Audit?.status ? `HTTP ${a.Audit.status}` : "LOGGED");
+          return `<tr>
+            <td>${a.Date}</td>
+            <td>${a.Side}</td>
+            <td><strong>${a.Symbol}</strong></td>
+            <td>${a.Shares}</td>
+            <td>${mode}</td>
+          </tr>`;
+        }).join("");
+      }
+    }
+
+    async function refresh() {
+      try {
+        const data = await loadLedgerJson();
+        renderLedger(data);
+      } catch (err) {
+        document.getElementById("metaSub").textContent = `Error: ${err.message}`;
+        document.getElementById("todayActivity").innerHTML =
+          `<div class="act-item"><div class="neg">Could not load upstox_paper_ledger.json: ${err.message}</div></div>`;
+      }
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", refresh);
+    refresh();
+  </script>
+</body>
+</html>
