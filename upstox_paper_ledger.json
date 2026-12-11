@@ -1,11 +1,2990 @@
 {
   "starting_capital": 30000000.0,
-  "cash_balance": 30000000.0,
-  "open_book": {},
+  "cash_balance": 11386035.0,
+  "open_book": {
+    "CUPID": {
+      "instrument_key": "NSE_EQ|INE509F01029",
+      "shares": 2466,
+      "buy_date": "2026-11-30",
+      "buy_px": 419.95,
+      "high_watermark": 470.1,
+      "last_px": 470.1,
+      "total_cost": 1038392.8110899999
+    },
+    "ANANDRATHI": {
+      "instrument_key": "NSE_EQ|INE463V01026",
+      "shares": 735,
+      "buy_date": "2026-11-30",
+      "buy_px": 2440.0,
+      "high_watermark": 2449.5,
+      "last_px": 2437.0,
+      "total_cost": 1798242.18
+    },
+    "SANSERA": {
+      "instrument_key": "NSE_EQ|INE953O01021",
+      "shares": 239,
+      "buy_date": "2026-11-30",
+      "buy_px": 4871.1,
+      "high_watermark": 5391.8,
+      "last_px": 5363.5,
+      "total_cost": 1167336.22083
+    },
+    "WELSPUNLIV": {
+      "instrument_key": "NSE_EQ|INE192B01031",
+      "shares": 2439,
+      "buy_date": "2026-11-30",
+      "buy_px": 286.78,
+      "high_watermark": 291.9,
+      "last_px": 290.95,
+      "total_cost": 701344.9523339999
+    },
+    "SAILIFE": {
+      "instrument_key": "NSE_EQ|INE570L01029",
+      "shares": 414,
+      "buy_date": "2026-11-30",
+      "buy_px": 1827.6,
+      "high_watermark": 2031.9,
+      "last_px": 2031.9,
+      "total_cost": 758669.2912799999
+    },
+    "GLAND": {
+      "instrument_key": "NSE_EQ|INE068V01023",
+      "shares": 386,
+      "buy_date": "2026-11-30",
+      "buy_px": 3468.8,
+      "high_watermark": 3506.8,
+      "last_px": 3368.4,
+      "total_cost": 1342571.98336
+    },
+    "ACMESOLAR": {
+      "instrument_key": "NSE_EQ|INE622W01025",
+      "shares": 2948,
+      "buy_date": "2026-11-30",
+      "buy_px": 433.8,
+      "high_watermark": 433.8,
+      "last_px": 399.55,
+      "total_cost": 1282295.2744800001
+    },
+    "SONACOMS": {
+      "instrument_key": "NSE_EQ|INE073K01018",
+      "shares": 1660,
+      "buy_date": "2026-11-30",
+      "buy_px": 918.9,
+      "high_watermark": 983.8,
+      "last_px": 974.1,
+      "total_cost": 1529492.5097999999
+    },
+    "SYRMA": {
+      "instrument_key": "NSE_EQ|INE0DYJ01015",
+      "shares": 419,
+      "buy_date": "2026-11-30",
+      "buy_px": 1610.9,
+      "high_watermark": 1667.0,
+      "last_px": 1636.4,
+      "total_cost": 676789.5111700001
+    },
+    "EMCURE": {
+      "instrument_key": "NSE_EQ|INE168P01015",
+      "shares": 338,
+      "buy_date": "2026-11-30",
+      "buy_px": 2323.1,
+      "high_watermark": 2352.3,
+      "last_px": 2208.1,
+      "total_cost": 787327.8610599999
+    },
+    "INOXINDIA": {
+      "instrument_key": "NSE_EQ|INE616N01034",
+      "shares": 307,
+      "buy_date": "2026-11-30",
+      "buy_px": 2217.6,
+      "high_watermark": 2370.0,
+      "last_px": 2303.3,
+      "total_cost": 682641.3686399999
+    },
+    "ACUTAAS": {
+      "instrument_key": "NSE_EQ|INE00FF01025",
+      "shares": 247,
+      "buy_date": "2026-11-30",
+      "buy_px": 4085.0,
+      "high_watermark": 4350.0,
+      "last_px": 4277.0,
+      "total_cost": 1011719.2864999999
+    },
+    "NAVINFLUOR": {
+      "instrument_key": "NSE_EQ|INE048G01026",
+      "shares": 79,
+      "buy_date": "2026-11-30",
+      "buy_px": 10390.5,
+      "high_watermark": 11508.0,
+      "last_px": 11450.0,
+      "total_cost": 823065.7936499999
+    },
+    "CRAFTSMAN": {
+      "instrument_key": "NSE_EQ|INE00LO01017",
+      "shares": 88,
+      "buy_date": "2026-11-30",
+      "buy_px": 12150.0,
+      "high_watermark": 12739.0,
+      "last_px": 12739.0,
+      "total_cost": 1072086.8399999999
+    },
+    "PTCIL": {
+      "instrument_key": "NSE_EQ|INE596F01018",
+      "shares": 47,
+      "buy_date": "2026-11-30",
+      "buy_px": 25410.0,
+      "high_watermark": 27625.0,
+      "last_px": 24415.0,
+      "total_cost": 1197494.5289999999
+    },
+    "AETHER": {
+      "instrument_key": "NSE_EQ|INE0BWX01014",
+      "shares": 308,
+      "buy_date": "2026-11-30",
+      "buy_px": 1789.0,
+      "high_watermark": 1974.7,
+      "last_px": 1921.2,
+      "total_cost": 552499.7324
+    },
+    "HONASA": {
+      "instrument_key": "NSE_EQ|INE0J5401028",
+      "shares": 1319,
+      "buy_date": "2026-11-30",
+      "buy_px": 531.9,
+      "high_watermark": 554.7,
+      "last_px": 545.45,
+      "total_cost": 703470.35547
+    },
+    "GABRIEL": {
+      "instrument_key": "NSE_EQ|INE524A01029",
+      "shares": 202,
+      "buy_date": "2026-11-30",
+      "buy_px": 1518.2,
+      "high_watermark": 1518.2,
+      "last_px": 1459.4,
+      "total_cost": 307504.42628
+    },
+    "ATHERENERG": {
+      "instrument_key": "NSE_EQ|INE0LEZ01016",
+      "shares": 285,
+      "buy_date": "2026-11-30",
+      "buy_px": 2002.8,
+      "high_watermark": 2035.0,
+      "last_px": 2035.0,
+      "total_cost": 572339.1546
+    },
+    "PVRINOX": {
+      "instrument_key": "NSE_EQ|INE191H01014",
+      "shares": 369,
+      "buy_date": "2026-11-30",
+      "buy_px": 1645.1,
+      "high_watermark": 1699.3,
+      "last_px": 1677.0,
+      "total_cost": 608680.91313
+    }
+  },
   "closed_trades": [],
-  "nav_history": [],
-  "order_audit": [],
-  "cumulative_turnover": 0.0,
+  "nav_history": [
+    {
+      "Date": "2025-10-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-14",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-10-31",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-14",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-26",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-11-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-26",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2025-12-31",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-14",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-01-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-26",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-02-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-03-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-04-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-14",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-26",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-05-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-06-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-14",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 0.0
+    },
+    {
+      "Date": "2026-07-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 60.17
+    },
+    {
+      "Date": "2026-07-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 60.59
+    },
+    {
+      "Date": "2026-07-31",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 59.75
+    },
+    {
+      "Date": "2026-08-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 62.71
+    },
+    {
+      "Date": "2026-08-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 61.86
+    },
+    {
+      "Date": "2026-08-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.14
+    },
+    {
+      "Date": "2026-08-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.98
+    },
+    {
+      "Date": "2026-08-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 62.45
+    },
+    {
+      "Date": "2026-08-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.03
+    },
+    {
+      "Date": "2026-08-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 62.18
+    },
+    {
+      "Date": "2026-08-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 62.18
+    },
+    {
+      "Date": "2026-08-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 64.71
+    },
+    {
+      "Date": "2026-08-14",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.87
+    },
+    {
+      "Date": "2026-08-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.87
+    },
+    {
+      "Date": "2026-08-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 61.76
+    },
+    {
+      "Date": "2026-08-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 59.66
+    },
+    {
+      "Date": "2026-08-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 61.34
+    },
+    {
+      "Date": "2026-08-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 61.34
+    },
+    {
+      "Date": "2026-08-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.45
+    },
+    {
+      "Date": "2026-08-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.03
+    },
+    {
+      "Date": "2026-08-26",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 64.29
+    },
+    {
+      "Date": "2026-08-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 62.18
+    },
+    {
+      "Date": "2026-08-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 63.03
+    },
+    {
+      "Date": "2026-08-31",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 62.18
+    },
+    {
+      "Date": "2026-09-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 61.76
+    },
+    {
+      "Date": "2026-09-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 59.66
+    },
+    {
+      "Date": "2026-09-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 61.09
+    },
+    {
+      "Date": "2026-09-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 61.92
+    },
+    {
+      "Date": "2026-09-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 60.17
+    },
+    {
+      "Date": "2026-09-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 59.92
+    },
+    {
+      "Date": "2026-09-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 57.85
+    },
+    {
+      "Date": "2026-09-10",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 57.85
+    },
+    {
+      "Date": "2026-09-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 58.26
+    },
+    {
+      "Date": "2026-09-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 52.07
+    },
+    {
+      "Date": "2026-09-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 52.89
+    },
+    {
+      "Date": "2026-09-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 54.13
+    },
+    {
+      "Date": "2026-09-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 57.02
+    },
+    {
+      "Date": "2026-09-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 55.79
+    },
+    {
+      "Date": "2026-09-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 56.61
+    },
+    {
+      "Date": "2026-09-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 59.09
+    },
+    {
+      "Date": "2026-09-24",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 55.37
+    },
+    {
+      "Date": "2026-09-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 54.96
+    },
+    {
+      "Date": "2026-09-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 52.48
+    },
+    {
+      "Date": "2026-09-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 51.65
+    },
+    {
+      "Date": "2026-09-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 52.07
+    },
+    {
+      "Date": "2026-10-01",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 46.28
+    },
+    {
+      "Date": "2026-10-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 48.35
+    },
+    {
+      "Date": "2026-10-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 49.17
+    },
+    {
+      "Date": "2026-10-07",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 47.52
+    },
+    {
+      "Date": "2026-10-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.45
+    },
+    {
+      "Date": "2026-10-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 46.69
+    },
+    {
+      "Date": "2026-10-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 47.93
+    },
+    {
+      "Date": "2026-10-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 47.93
+    },
+    {
+      "Date": "2026-10-14",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 50.0
+    },
+    {
+      "Date": "2026-10-15",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 49.17
+    },
+    {
+      "Date": "2026-10-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 48.35
+    },
+    {
+      "Date": "2026-10-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 47.11
+    },
+    {
+      "Date": "2026-10-21",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 40.5
+    },
+    {
+      "Date": "2026-10-22",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 39.67
+    },
+    {
+      "Date": "2026-10-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 32.64
+    },
+    {
+      "Date": "2026-10-26",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 35.95
+    },
+    {
+      "Date": "2026-10-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 39.26
+    },
+    {
+      "Date": "2026-10-28",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 39.26
+    },
+    {
+      "Date": "2026-10-29",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 40.08
+    },
+    {
+      "Date": "2026-10-30",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 33.47
+    },
+    {
+      "Date": "2026-11-02",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 36.78
+    },
+    {
+      "Date": "2026-11-03",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 39.67
+    },
+    {
+      "Date": "2026-11-04",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 43.8
+    },
+    {
+      "Date": "2026-11-05",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.04
+    },
+    {
+      "Date": "2026-11-06",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 42.98
+    },
+    {
+      "Date": "2026-11-08",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 46.28
+    },
+    {
+      "Date": "2026-11-09",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 42.98
+    },
+    {
+      "Date": "2026-11-11",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 44.63
+    },
+    {
+      "Date": "2026-11-12",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 50.0
+    },
+    {
+      "Date": "2026-11-13",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.45
+    },
+    {
+      "Date": "2026-11-16",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.45
+    },
+    {
+      "Date": "2026-11-17",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 47.11
+    },
+    {
+      "Date": "2026-11-18",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.04
+    },
+    {
+      "Date": "2026-11-19",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 47.11
+    },
+    {
+      "Date": "2026-11-20",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 46.69
+    },
+    {
+      "Date": "2026-11-23",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.87
+    },
+    {
+      "Date": "2026-11-25",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.45
+    },
+    {
+      "Date": "2026-11-26",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 46.28
+    },
+    {
+      "Date": "2026-11-27",
+      "NAV": 30000000.0,
+      "Cash": 30000000.0,
+      "Invested": 0.0,
+      "Positions": 0,
+      "BreadthPct": 45.87
+    },
+    {
+      "Date": "2026-11-30",
+      "NAV": 29949877.62,
+      "Cash": 11386035.0,
+      "Invested": 18563842.62,
+      "Positions": 20,
+      "BreadthPct": 47.11
+    },
+    {
+      "Date": "2026-12-01",
+      "NAV": 30144527.35,
+      "Cash": 11386035.0,
+      "Invested": 18758492.35,
+      "Positions": 20,
+      "BreadthPct": 48.76
+    },
+    {
+      "Date": "2026-12-02",
+      "NAV": 30068095.05,
+      "Cash": 11386035.0,
+      "Invested": 18682060.05,
+      "Positions": 20,
+      "BreadthPct": 46.28
+    },
+    {
+      "Date": "2026-12-03",
+      "NAV": 30227899.45,
+      "Cash": 11386035.0,
+      "Invested": 18841864.45,
+      "Positions": 20,
+      "BreadthPct": 46.69
+    },
+    {
+      "Date": "2026-12-04",
+      "NAV": 30207349.9,
+      "Cash": 11386035.0,
+      "Invested": 18821314.9,
+      "Positions": 20,
+      "BreadthPct": 47.11
+    },
+    {
+      "Date": "2026-12-07",
+      "NAV": 30394720.15,
+      "Cash": 11386035.0,
+      "Invested": 19008685.15,
+      "Positions": 20,
+      "BreadthPct": 46.69
+    },
+    {
+      "Date": "2026-12-08",
+      "NAV": 30402503.5,
+      "Cash": 11386035.0,
+      "Invested": 19016468.5,
+      "Positions": 20,
+      "BreadthPct": 47.52
+    },
+    {
+      "Date": "2026-12-09",
+      "NAV": 30557077.55,
+      "Cash": 11386035.0,
+      "Invested": 19171042.55,
+      "Positions": 20,
+      "BreadthPct": 50.0
+    },
+    {
+      "Date": "2026-12-10",
+      "NAV": 30437662.0,
+      "Cash": 11386035.0,
+      "Invested": 19051627.0,
+      "Positions": 20,
+      "BreadthPct": 46.69
+    }
+  ],
+  "order_audit": [
+    {
+      "Date": "2026-11-30",
+      "Symbol": "CUPID",
+      "Side": "BUY",
+      "Shares": 2466,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 2466,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE509F01029",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "ANANDRATHI",
+      "Side": "BUY",
+      "Shares": 735,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 735,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE463V01026",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "SANSERA",
+      "Side": "BUY",
+      "Shares": 239,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 239,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE953O01021",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "WELSPUNLIV",
+      "Side": "BUY",
+      "Shares": 2439,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 2439,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE192B01031",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "SAILIFE",
+      "Side": "BUY",
+      "Shares": 414,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 414,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE570L01029",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "GLAND",
+      "Side": "BUY",
+      "Shares": 386,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 386,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE068V01023",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "ACMESOLAR",
+      "Side": "BUY",
+      "Shares": 2948,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 2948,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE622W01025",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "SONACOMS",
+      "Side": "BUY",
+      "Shares": 1660,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 1660,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE073K01018",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "SYRMA",
+      "Side": "BUY",
+      "Shares": 419,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 419,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE0DYJ01015",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "EMCURE",
+      "Side": "BUY",
+      "Shares": 338,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 338,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE168P01015",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "INOXINDIA",
+      "Side": "BUY",
+      "Shares": 307,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 307,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE616N01034",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "ACUTAAS",
+      "Side": "BUY",
+      "Shares": 247,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 247,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE00FF01025",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "NAVINFLUOR",
+      "Side": "BUY",
+      "Shares": 79,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 79,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE048G01026",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "CRAFTSMAN",
+      "Side": "BUY",
+      "Shares": 88,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 88,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE00LO01017",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "PTCIL",
+      "Side": "BUY",
+      "Shares": 47,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 47,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE596F01018",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "AETHER",
+      "Side": "BUY",
+      "Shares": 308,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 308,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE0BWX01014",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "HONASA",
+      "Side": "BUY",
+      "Shares": 1319,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 1319,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE0J5401028",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "GABRIEL",
+      "Side": "BUY",
+      "Shares": 202,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 202,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE524A01029",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "ATHERENERG",
+      "Side": "BUY",
+      "Shares": 285,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 285,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE0LEZ01016",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    },
+    {
+      "Date": "2026-11-30",
+      "Symbol": "PVRINOX",
+      "Side": "BUY",
+      "Shares": 369,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 369,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE191H01014",
+          "order_type": "MARKET",
+          "transaction_type": "BUY",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
+    }
+  ],
+  "cumulative_turnover": 18563842.62,
   "circuit_holds": 0,
-  "last_run_date": null
+  "last_run_date": "2026-12-10"
 }
