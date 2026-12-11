@@ -70,18 +70,35 @@ def map_upstox_equity_tokens(symbols: list[str]) -> dict[str, str]:
     with gzip.GzipFile(fileobj=io.BytesIO(resp.content)) as gz:
         idf = pd.read_csv(gz, low_memory=False)
 
-    eq_df = idf[
-        (idf["exchange"].astype(str).str.upper() == "NSE_EQ")
-        | (
-            (idf["segment"].astype(str).str.upper().isin(["NSE_EQ", "NSE"]))
-            & (idf["instrument_type"].astype(str).str.upper().isin(["EQ", "EQUITY"]))
+    cols_lower = {c.lower(): c for c in idf.columns}
+    seg_col = cols_lower.get("segment")
+    exch_col = cols_lower.get("exchange")
+    itype_col = cols_lower.get("instrument_type")
+    symbol_col = cols_lower.get("tradingsymbol") or cols_lower.get("trading_symbol")
+    key_col = cols_lower.get("instrument_key") or cols_lower.get("instrument_token")
+
+    if not symbol_col or not key_col:
+        raise KeyError(f"Missing symbol/key columns in NSE instruments CSV. Available: {list(idf.columns)}")
+
+    eq_df = idf.copy()
+    mask = pd.Series(True, index=eq_df.index)
+
+    if seg_col and itype_col:
+        mask = eq_df[seg_col].astype(str).str.upper().isin(["NSE_EQ", "NSE"]) & (
+            eq_df[itype_col].astype(str).str.upper().isin(["EQ", "EQUITY"])
         )
-    ].copy()
+    elif seg_col:
+        mask = eq_df[seg_col].astype(str).str.upper().isin(["NSE_EQ", "NSE"])
+    elif exch_col and itype_col:
+        mask = eq_df[exch_col].astype(str).str.upper().isin(["NSE_EQ", "NSE"]) & (
+            eq_df[itype_col].astype(str).str.upper().isin(["EQ", "EQUITY"])
+        )
+    elif exch_col:
+        mask = eq_df[exch_col].astype(str).str.upper().isin(["NSE_EQ", "NSE"])
 
-    symbol_col = "tradingsymbol" if "tradingsymbol" in eq_df.columns else "trading_symbol"
-    key_col = "instrument_key" if "instrument_key" in eq_df.columns else "instrument_token"
-
+    eq_df = eq_df[mask].copy()
     eq_df[symbol_col] = eq_df[symbol_col].astype(str).str.strip().str.upper()
+
     mapping = (
         eq_df[eq_df[symbol_col].isin(set(symbols))]
         .drop_duplicates(subset=[symbol_col])
