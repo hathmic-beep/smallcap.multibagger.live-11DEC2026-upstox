@@ -13,14 +13,14 @@
       padding: 2rem;
     }
     .card {
-      max-width: 560px;
+      max-width: 580px;
       margin: 0 auto;
       background: #1e293b;
       border: 1px solid #334155;
       border-radius: 12px;
       padding: 1.5rem;
     }
-    h1 { font-size: 1.25rem; margin: 0 0 0.5rem; }
+    h1 { font-size: 1.25rem; margin: 0 0 0.4rem; }
     p.sub { color: #94a3b8; font-size: 0.9rem; margin: 0 0 1.25rem; }
     label { display: block; font-size: 0.85rem; color: #cbd5e1; margin-top: 0.9rem; margin-bottom: 0.35rem; }
     input, select {
@@ -48,7 +48,7 @@
     button:hover { background: #1d4ed8; }
     .status {
       margin-top: 1rem;
-      padding: 0.75rem;
+      padding: 0.85rem;
       border-radius: 8px;
       background: #0f172a;
       border: 1px solid #334155;
@@ -62,7 +62,7 @@
 <body>
   <div class="card">
     <h1>Upstox Smallcap Paper Engine</h1>
-    <p class="sub">Enter your daily Upstox Access Token and trigger GitHub Actions on demand.</p>
+    <p class="sub">Dispatch your daily Upstox Access Token to GitHub Actions.</p>
 
     <label for="owner">GitHub Owner</label>
     <input id="owner" type="text" value="hathmic-beep" />
@@ -93,6 +93,19 @@
     const runBtn = document.getElementById("runBtn");
     const statusBox = document.getElementById("status");
 
+    async function listRepoWorkflows(owner, repo, ghPat) {
+      const listUrl = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/actions/workflows`;
+      const r = await fetch(listUrl, {
+        headers: {
+          "Accept": "application/vnd.github+json",
+          "Authorization": `Bearer ${ghPat}`,
+          "X-GitHub-Api-Version": "2026-03-10"
+        }
+      });
+      if (!r.ok) return null;
+      return r.json();
+    }
+
     runBtn.addEventListener("click", async () => {
       const owner = document.getElementById("owner").value.trim();
       const repo = document.getElementById("repo").value.trim();
@@ -107,10 +120,10 @@
       }
 
       statusBox.textContent = "Dispatching workflow...";
-      const url = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/actions/workflows/${encodeURIComponent(workflow)}/dispatches`;
+      const dispatchUrl = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/actions/workflows/${encodeURIComponent(workflow)}/dispatches`;
 
       try {
-        const res = await fetch(url, {
+        const res = await fetch(dispatchUrl, {
           method: "POST",
           headers: {
             "Accept": "application/vnd.github+json",
@@ -128,11 +141,24 @@
         });
 
         if (res.status === 204) {
-          statusBox.textContent = `Success (204): Workflow '${workflow}' dispatched on '${owner}/${repo}@main'.\nCheck the Actions tab for live logs.`;
-        } else {
-          const text = await res.text();
-          statusBox.textContent = `Error (${res.status}):\n${text}`;
+          statusBox.textContent = `Success (204): Workflow '${workflow}' dispatched on '${owner}/${repo}@main'.\nOpen the Actions tab to monitor execution.`;
+          return;
         }
+
+        const errText = await res.text();
+        let diag = `Error (${res.status}):\n${errText}`;
+
+        if (res.status === 404) {
+          const wfList = await listRepoWorkflows(owner, repo, ghPat);
+          if (wfList && Array.isArray(wfList.workflows)) {
+            const names = wfList.workflows.map(w => `${w.name} (${w.path})`);
+            diag += `\n\nVisible workflows for this PAT on ${owner}/${repo}:\n` +
+                    (names.length ? names.join("\n") : "None found — check PAT repo selection & Actions: Read and write permission.");
+          } else {
+            diag += "\n\nCould not list workflows — verify PAT has access to 'smallcap.multibagger.live-11DEC2026-upstox' and 'Actions: Read and write'.";
+          }
+        }
+        statusBox.textContent = diag;
       } catch (err) {
         statusBox.textContent = `Request failed: ${err.message}`;
       }
