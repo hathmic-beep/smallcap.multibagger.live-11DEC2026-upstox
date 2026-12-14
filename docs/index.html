@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Upstox Smallcap Engine — Holdings, Analytics &amp; Daily Activity</title>
+  <title>Upstox Smallcap Engine — Live NAV, Analytics &amp; Daily Activity</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -17,6 +17,7 @@
       --green: #22c55e;
       --red: #ef4444;
       --amber: #f59e0b;
+      --cyan: #38bdf8;
     }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -32,7 +33,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1rem;
     }
     h1 { margin: 0; font-size: 1.35rem; }
     .sub { color: var(--muted); font-size: 0.88rem; margin-top: 0.25rem; }
@@ -54,6 +55,46 @@
       cursor: pointer;
     }
     button:hover, a.btn.primary:hover { background: #1d4ed8; }
+    button.secondary {
+      background: #334155;
+      border-color: #475569;
+    }
+    button.secondary:hover { background: #475569; }
+    button.danger {
+      background: rgba(239, 68, 68, 0.2);
+      border-color: var(--red);
+      color: #fca5a5;
+    }
+    .live-bar {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .live-status {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.85rem;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #64748b;
+      display: inline-block;
+    }
+    .dot.live {
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+    .dot.warn { background: var(--amber); }
     .kpis {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
@@ -71,7 +112,7 @@
     .kpi .hint { font-size: 0.75rem; color: var(--muted); margin-top: 0.2rem; }
     .charts-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
       gap: 1rem;
       margin-bottom: 1.25rem;
     }
@@ -137,22 +178,45 @@
   <div class="wrap">
     <div class="topbar">
       <div>
-        <h1>Upstox Smallcap Ledger — Holdings, Analytics &amp; Daily Activity</h1>
+        <h1>Upstox Smallcap Ledger — Live NAV, Analytics &amp; Daily Activity</h1>
         <div id="metaSub" class="sub">Loading ledger from GitHub...</div>
       </div>
       <div class="controls">
         <input id="owner" type="text" value="hathmic-beep" size="12" />
         <input id="repo" type="text" value="smallcap.multibagger.live-11DEC2026-upstox" size="34" />
         <button id="refreshBtn" type="button">Refresh Ledger</button>
-        <a class="btn primary" href="index.html">Token Trigger</a>
+        <a class="btn primary" href="ledger.html">Static Ledger</a>
+      </div>
+    </div>
+
+    <div class="live-bar">
+      <div class="live-status">
+        <span id="liveDot" class="dot"></span>
+        <span id="liveStatusText">Live Feed: Offline (showing EOD ledger prices)</span>
+      </div>
+      <div class="controls">
+        <input id="tokenInput" type="password" placeholder="Paste Upstox Access Token (session only)" size="32" />
+        <select id="pollInterval">
+          <option value="5000" selected>Every 5s</option>
+          <option value="15000">Every 15s</option>
+          <option value="30000">Every 30s</option>
+          <option value="60000">Every 60s</option>
+        </select>
+        <button id="toggleLiveBtn" type="button">Start Live Feed</button>
+        <button id="clearIntradayBtn" type="button" class="secondary">Reset Intraday Graph</button>
       </div>
     </div>
 
     <div class="kpis">
       <div class="kpi">
-        <div class="label">Latest NAV</div>
+        <div class="label">Live / Latest NAV</div>
         <div id="kpiNav" class="val">—</div>
         <div id="kpiTotalRet" class="hint">Total Return: —</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Intraday Change</div>
+        <div id="kpiDayDelta" class="val">—</div>
+        <div id="kpiDayDeltaPct" class="hint">vs. Previous EOD Close</div>
       </div>
       <div class="kpi">
         <div class="label">CAGR (Annualized)</div>
@@ -189,6 +253,15 @@
     <div class="charts-grid">
       <div class="card">
         <div class="card-header">
+          <h2>Intraday Live NAV Trajectory (₹)</h2>
+          <span id="intradayCount" class="muted" style="font-size:0.8rem;">0 ticks</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="intradayChart"></canvas>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header">
           <h2>Daily NAV Trajectory (₹)</h2>
         </div>
         <div class="chart-box">
@@ -218,7 +291,7 @@
 
     <div class="card">
       <div class="card-header">
-        <h2>Currently Held Stocks (Open Book)</h2>
+        <h2>Currently Held Stocks (Open Book — Live Mark-to-Market)</h2>
       </div>
       <div class="table-wrap">
         <table>
@@ -228,7 +301,8 @@
               <th>Buy Date</th>
               <th>Shares</th>
               <th>Buy Price</th>
-              <th>Last Price</th>
+              <th>Live / Last Price</th>
+              <th>Day %</th>
               <th>High Watermark</th>
               <th>25% Trail Stop</th>
               <th>Invested Cost</th>
@@ -238,7 +312,7 @@
             </tr>
           </thead>
           <tbody id="holdingsBody">
-            <tr><td colspan="11" class="muted">Loading holdings...</td></tr>
+            <tr><td colspan="12" class="muted">Loading holdings...</td></tr>
           </tbody>
         </table>
       </div>
@@ -298,8 +372,49 @@
     const fmtNum = (n) => Number(n || 0).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
     let cachedLedger = null;
+    let liveQuotes = {}; // { "NSE_EQ|INE...": { ltp, cp } }
+    let intradaySeries = []; // [{ time, nav }]
+    let liveTimer = null;
+    let isLiveRunning = false;
+
+    let intradayChartInstance = null;
     let navChartInstance = null;
     let utilChartInstance = null;
+
+    function getTodayIST() {
+      return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+    }
+
+    function getTimeIST() {
+      return new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Asia/Kolkata",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      }).format(new Date());
+    }
+
+    function intradayStorageKey() {
+      const repo = document.getElementById("repo").value.trim();
+      return `intraday_nav_${repo}_${getTodayIST()}`;
+    }
+
+    function loadSavedIntraday() {
+      try {
+        const raw = localStorage.getItem(intradayStorageKey());
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) intradaySeries = parsed;
+        }
+      } catch (_) {}
+    }
+
+    function saveIntraday() {
+      try {
+        localStorage.setItem(intradayStorageKey(), JSON.stringify(intradaySeries.slice(-600)));
+      } catch (_) {}
+    }
 
     async function loadLedgerJson() {
       const owner = document.getElementById("owner").value.trim();
@@ -315,11 +430,47 @@
       return res.json();
     }
 
+    async function fetchRepoIntradaySnapshot() {
+      const owner = document.getElementById("owner").value.trim();
+      const repo = document.getElementById("repo").value.trim();
+      const url = `https://raw.githubusercontent.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/main/upstox_intraday_live.json?t=${Date.now()}`;
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) return null;
+      return res.json();
+    }
+
+    async function fetchUpstoxLiveLTP(token, instrumentKeys) {
+      if (!instrumentKeys.length) return {};
+      const query = instrumentKeys.map(k => encodeURIComponent(k)).join(",");
+      const url = `https://api.upstox.com/v3/market-quote/ltp?instrument_key=${query}`;
+      const res = await fetch(url, {
+        headers: {
+          "Authorization": `Bearer ${token}`,
+          "Accept": "application/json"
+        }
+      });
+      if (!res.ok) {
+        throw new Error(`Upstox API HTTP ${res.status}`);
+      }
+      const payload = await res.json();
+      const data = payload.data || {};
+      const out = {};
+
+      for (const [respKey, quote] of Object.entries(data)) {
+        const instToken = quote.instrument_token || respKey;
+        const ltp = Number(quote.last_price ?? quote.ltp ?? 0);
+        const cp = Number(quote.cp ?? quote.close_price ?? 0);
+        if (ltp > 0) {
+          out[instToken] = { ltp, cp };
+        }
+      }
+      return out;
+    }
+
     function computeMetrics(data, navHist, closedTrades, latestNav) {
       const startCap = Number(data.starting_capital || (navHist.length ? navHist[0].NAV : 30000000));
       const totalRetPct = startCap > 0 ? ((latestNav / startCap) - 1) * 100 : 0;
 
-      // Max Drawdown from nav_history
       let peak = startCap;
       let maxDdPct = 0;
       for (const row of navHist) {
@@ -330,8 +481,11 @@
           if (dd < maxDdPct) maxDdPct = dd;
         }
       }
+      if (peak > 0 && latestNav < peak) {
+        const liveDd = ((latestNav - peak) / peak) * 100;
+        if (liveDd < maxDdPct) maxDdPct = liveDd;
+      }
 
-      // CAGR (from first active/invested date or start of nav_history to latest date)
       let cagrText = "N/A";
       let spanText = "Insufficient window";
       if (navHist.length >= 2) {
@@ -352,13 +506,78 @@
         }
       }
 
-      // Win rate on closed trades
       const totalClosed = closedTrades.length;
       const wins = closedTrades.filter(t => Number(t.NetPnL || 0) > 0).length;
       const winRateText = totalClosed > 0 ? `${((wins / totalClosed) * 100).toFixed(1)}%` : "—";
       const winCountText = totalClosed > 0 ? `${wins}W / ${totalClosed - wins}L (${totalClosed} trades)` : "No closed trades yet";
 
       return { startCap, totalRetPct, maxDdPct, cagrText, spanText, winRateText, winCountText };
+    }
+
+    function renderIntradayChart(prevCloseNav) {
+      document.getElementById("intradayCount").textContent = `${intradaySeries.length} points (${getTodayIST()})`;
+      const labels = intradaySeries.length ? intradaySeries.map(p => p.time) : ["EOD Baseline"];
+      const navPoints = intradaySeries.length ? intradaySeries.map(p => p.nav) : [prevCloseNav];
+      const refLine = labels.map(() => prevCloseNav);
+
+      if (!intradayChartInstance) {
+        const ctx = document.getElementById("intradayChart").getContext("2d");
+        intradayChartInstance = new Chart(ctx, {
+          type: "line",
+          data: {
+            labels,
+            datasets: [
+              {
+                label: "Intraday Live NAV (₹)",
+                data: navPoints,
+                borderColor: "#38bdf8",
+                backgroundColor: "rgba(56, 189, 248, 0.15)",
+                fill: true,
+                tension: 0.2,
+                pointRadius: 2,
+                borderWidth: 2
+              },
+              {
+                label: "Prev EOD NAV (₹)",
+                data: refLine,
+                borderColor: "#64748b",
+                borderDash: [5, 5],
+                pointRadius: 0,
+                borderWidth: 1.5
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            animation: false,
+            interaction: { mode: "index", intersect: false },
+            plugins: {
+              legend: { labels: { color: "#cbd5e1", font: { size: 11 } } },
+              tooltip: {
+                callbacks: {
+                  label: (ctx) => `${ctx.dataset.label}: ${fmtINR(ctx.parsed.y)}`
+                }
+              }
+            },
+            scales: {
+              x: { ticks: { color: "#94a3b8", maxTicksLimit: 8 }, grid: { color: "rgba(51,65,85,0.4)" } },
+              y: {
+                ticks: {
+                  color: "#94a3b8",
+                  callback: (v) => "₹" + (Number(v) / 1e7).toFixed(3) + " Cr"
+                },
+                grid: { color: "rgba(51,65,85,0.4)" }
+              }
+            }
+          }
+        });
+      } else {
+        intradayChartInstance.data.labels = labels;
+        intradayChartInstance.data.datasets[0].data = navPoints;
+        intradayChartInstance.data.datasets[1].data = refLine;
+        intradayChartInstance.update("none");
+      }
     }
 
     function renderCharts(navHist, startCap) {
@@ -514,7 +733,6 @@
         items.push(`<div class="act-item"><div><span class="badge buy">BOUGHT</span> <strong>${sym}</strong> — ${shares} shares @ ₹${fmtNum(buyPx)} (Cost: ${fmtINR(cost)})</div><div class="muted">${selectedDate}</div></div>`);
       }
 
-      // Include historical buys from order_audit if position was later closed
       for (const a of dayAudit) {
         if (a.Side === "BUY" && !seenBuySyms.has(a.Symbol)) {
           items.push(`<div class="act-item"><div><span class="badge buy">BOUGHT</span> <strong>${a.Symbol}</strong> — ${a.Shares} shares · Mode: ${a.Audit?.mode || "RECORDED"}</div><div class="muted">${selectedDate}</div></div>`);
@@ -542,7 +760,7 @@
       todayBox.innerHTML = items.join("");
     }
 
-    function renderLedger(data) {
+    function renderLedger(data, recordIntradayTick = false) {
       cachedLedger = data;
       const navHist = Array.isArray(data.nav_history) ? data.nav_history : [];
       const latestNavRow = navHist.length ? navHist[navHist.length - 1] : null;
@@ -553,13 +771,20 @@
 
       let totalCost = 0;
       let totalMkt = 0;
+      const hasLive = Object.keys(liveQuotes).length > 0;
+
       const holdingsRows = Object.entries(openBook)
         .sort(([a], [b]) => a.localeCompare(b))
         .map(([sym, pos]) => {
           const shares = Number(pos.shares || 0);
           const buyPx = Number(pos.buy_px || 0);
-          const lastPx = Number(pos.last_px ?? buyPx);
-          const hwm = Number(pos.high_watermark ?? lastPx);
+          const eodPx = Number(pos.last_px ?? buyPx);
+          const q = pos.instrument_key ? liveQuotes[pos.instrument_key] : null;
+          const lastPx = q && q.ltp > 0 ? q.ltp : eodPx;
+          const refClose = q && q.cp > 0 ? q.cp : eodPx;
+          const dayPct = refClose > 0 ? ((lastPx / refClose) - 1) * 100 : 0;
+
+          const hwm = Math.max(Number(pos.high_watermark ?? lastPx), lastPx);
           const trailStop = hwm * 0.75;
           const cost = Number(pos.total_cost || shares * buyPx);
           const mkt = shares * lastPx;
@@ -567,24 +792,42 @@
           const retPct = cost > 0 ? ((mkt / cost) - 1) * 100 : 0;
           totalCost += cost;
           totalMkt += mkt;
-          return { sym, pos, shares, buyPx, lastPx, hwm, trailStop, cost, mkt, pnl, retPct };
+          return { sym, pos, shares, buyPx, lastPx, dayPct, hwm, trailStop, cost, mkt, pnl, retPct };
         });
 
       const unrealPnl = totalMkt - totalCost;
-      const navVal = latestNavRow ? Number(latestNavRow.NAV) : (Number(data.cash_balance || 0) + totalMkt);
-      const cashVal = latestNavRow ? Number(latestNavRow.Cash) : Number(data.cash_balance || 0);
-      const invVal = latestNavRow ? Number(latestNavRow.Invested) : totalMkt;
+      const cashVal = Number(data.cash_balance ?? (latestNavRow ? latestNavRow.Cash : 0));
+      const eodNavVal = latestNavRow ? Number(latestNavRow.NAV) : (cashVal + totalMkt);
+      const navVal = hasLive ? (cashVal + totalMkt) : eodNavVal;
+      const invVal = hasLive ? totalMkt : (latestNavRow ? Number(latestNavRow.Invested) : totalMkt);
       const utilPct = navVal > 0 ? (invVal / navVal) * 100 : 0;
+
+      if (recordIntradayTick) {
+        const tLabel = getTimeIST();
+        const lastPt = intradaySeries[intradaySeries.length - 1];
+        if (!lastPt || lastPt.time !== tLabel) {
+          intradaySeries.push({ time: tLabel, nav: Number(navVal.toFixed(2)) });
+          saveIntraday();
+        }
+      }
 
       const metrics = computeMetrics(data, navHist, closedTrades, navVal);
 
       document.getElementById("metaSub").textContent =
-        `Last run: ${lastDate} | Turnover: ${fmtINR(data.cumulative_turnover)} | Circuit holds: ${data.circuit_holds || 0}`;
+        `Last EOD run: ${lastDate} | Turnover: ${fmtINR(data.cumulative_turnover)} | Circuit holds: ${data.circuit_holds || 0}`;
 
       document.getElementById("kpiNav").textContent = fmtINR(navVal);
       const kpiTotalRet = document.getElementById("kpiTotalRet");
       kpiTotalRet.textContent = `Total Return: ${metrics.totalRetPct >= 0 ? "+" : ""}${metrics.totalRetPct.toFixed(2)}%`;
       kpiTotalRet.className = "hint " + (metrics.totalRetPct >= 0 ? "pos" : "neg");
+
+      const dayDelta = navVal - eodNavVal;
+      const dayDeltaPct = eodNavVal > 0 ? (dayDelta / eodNavVal) * 100 : 0;
+      const kpiDayDelta = document.getElementById("kpiDayDelta");
+      kpiDayDelta.textContent = `${dayDelta >= 0 ? "+" : ""}${fmtINR(dayDelta)}`;
+      kpiDayDelta.className = "val " + (dayDelta >= 0 ? "pos" : "neg");
+      document.getElementById("kpiDayDeltaPct").textContent =
+        `${dayDeltaPct >= 0 ? "+" : ""}${dayDeltaPct.toFixed(2)}% vs ${lastDate}`;
 
       const kpiCagr = document.getElementById("kpiCagr");
       kpiCagr.textContent = metrics.cagrText;
@@ -604,46 +847,48 @@
       const kpiUnreal = document.getElementById("kpiUnreal");
       kpiUnreal.textContent = `${unrealPnl >= 0 ? "+" : ""}${fmtINR(unrealPnl)}`;
       kpiUnreal.className = "val " + (unrealPnl >= 0 ? "pos" : "neg");
-      document.getElementById("kpiDate").textContent = `Last Date: ${lastDate}`;
+      document.getElementById("kpiDate").textContent = hasLive ? `Live IST ${getTimeIST()}` : `Last Date: ${lastDate}`;
 
-      // Charts
-      if (navHist.length) {
+      renderIntradayChart(eodNavVal);
+      if (navHist.length && !recordIntradayTick) {
         renderCharts(navHist, metrics.startCap);
       }
 
-      // Populate Date Selector Dropdown (most recent date first)
-      const dateSelect = document.getElementById("dateSelect");
-      const allDates = Array.from(new Set([
-        ...navHist.map(r => r.Date),
-        ...Object.values(openBook).map(p => p.buy_date).filter(Boolean),
-        ...closedTrades.map(t => t.SellDate).filter(Boolean),
-        ...orderAudit.map(a => a.Date).filter(Boolean)
-      ])).sort().reverse();
+      if (!recordIntradayTick) {
+        const dateSelect = document.getElementById("dateSelect");
+        const allDates = Array.from(new Set([
+          ...navHist.map(r => r.Date),
+          ...Object.values(openBook).map(p => p.buy_date).filter(Boolean),
+          ...closedTrades.map(t => t.SellDate).filter(Boolean),
+          ...orderAudit.map(a => a.Date).filter(Boolean)
+        ])).sort().reverse();
 
-      const prevSelected = dateSelect.value;
-      dateSelect.innerHTML = allDates
-        .map(d => `<option value="${d}">${d}${d === lastDate ? " (Latest)" : ""}</option>`)
-        .join("");
+        const prevSelected = dateSelect.value;
+        dateSelect.innerHTML = allDates
+          .map(d => `<option value="${d}">${d}${d === lastDate ? " (Latest)" : ""}</option>`)
+          .join("");
 
-      const activeDate = allDates.includes(prevSelected) ? prevSelected : (allDates[0] || lastDate);
-      if (activeDate) {
-        dateSelect.value = activeDate;
-        renderActivityForDate(activeDate);
+        const activeDate = allDates.includes(prevSelected) ? prevSelected : (allDates[0] || lastDate);
+        if (activeDate) {
+          dateSelect.value = activeDate;
+          renderActivityForDate(activeDate);
+        }
       }
 
-      // Open Holdings Table
       const hBody = document.getElementById("holdingsBody");
       if (!holdingsRows.length) {
-        hBody.innerHTML = `<tr><td colspan="11" class="muted">No open positions in open_book.</td></tr>`;
+        hBody.innerHTML = `<tr><td colspan="12" class="muted">No open positions in open_book.</td></tr>`;
       } else {
         hBody.innerHTML = holdingsRows.map(r => {
           const cls = r.pnl >= 0 ? "pos" : "neg";
+          const dCls = r.dayPct >= 0 ? "pos" : "neg";
           return `<tr>
             <td><strong>${r.sym}</strong></td>
             <td>${r.pos.buy_date || "—"}</td>
             <td>${r.shares}</td>
             <td>₹${fmtNum(r.buyPx)}</td>
             <td>₹${fmtNum(r.lastPx)}</td>
+            <td class="${dCls}">${r.dayPct >= 0 ? "+" : ""}${r.dayPct.toFixed(2)}%</td>
             <td>₹${fmtNum(r.hwm)}</td>
             <td>₹${fmtNum(r.trailStop)}</td>
             <td>${fmtINR(r.cost)}</td>
@@ -654,50 +899,109 @@
         }).join("");
       }
 
-      // Closed Trades Table
-      const cBody = document.getElementById("closedBody");
-      if (!closedTrades.length) {
-        cBody.innerHTML = `<tr><td colspan="9" class="muted">No closed trades yet.</td></tr>`;
-      } else {
-        cBody.innerHTML = [...closedTrades].reverse().map(t => {
-          const pnl = Number(t.NetPnL || 0);
-          const cls = pnl >= 0 ? "pos" : "neg";
-          return `<tr>
-            <td><strong>${t.Ticker}</strong></td>
-            <td>${t.BuyDate}</td>
-            <td>${t.SellDate}</td>
-            <td>${t.DaysHeld ?? "—"}</td>
-            <td>₹${fmtNum(t.BuyPx)}</td>
-            <td>₹${fmtNum(t.SellPx)}</td>
-            <td class="${cls}">${pnl >= 0 ? "+" : ""}${fmtINR(pnl)}</td>
-            <td class="${cls}">${Number(t.ReturnPct || 0).toFixed(2)}%</td>
-            <td>${t.Reason || "—"}</td>
-          </tr>`;
-        }).join("");
-      }
+      if (!recordIntradayTick) {
+        const cBody = document.getElementById("closedBody");
+        if (!closedTrades.length) {
+          cBody.innerHTML = `<tr><td colspan="9" class="muted">No closed trades yet.</td></tr>`;
+        } else {
+          cBody.innerHTML = [...closedTrades].reverse().map(t => {
+            const pnl = Number(t.NetPnL || 0);
+            const cls = pnl >= 0 ? "pos" : "neg";
+            return `<tr>
+              <td><strong>${t.Ticker}</strong></td>
+              <td>${t.BuyDate}</td>
+              <td>${t.SellDate}</td>
+              <td>${t.DaysHeld ?? "—"}</td>
+              <td>₹${fmtNum(t.BuyPx)}</td>
+              <td>₹${fmtNum(t.SellPx)}</td>
+              <td class="${cls}">${pnl >= 0 ? "+" : ""}${fmtINR(pnl)}</td>
+              <td class="${cls}">${Number(t.ReturnPct || 0).toFixed(2)}%</td>
+              <td>${t.Reason || "—"}</td>
+            </tr>`;
+          }).join("");
+        }
 
-      // Order Audit Table
-      const aBody = document.getElementById("auditBody");
-      if (!orderAudit.length) {
-        aBody.innerHTML = `<tr><td colspan="5" class="muted">No order audit entries recorded yet.</td></tr>`;
-      } else {
-        aBody.innerHTML = [...orderAudit].reverse().slice(0, 50).map(a => {
-          const mode = a.Audit?.mode || (a.Audit?.status ? `HTTP ${a.Audit.status}` : "LOGGED");
-          return `<tr>
-            <td>${a.Date}</td>
-            <td>${a.Side}</td>
-            <td><strong>${a.Symbol}</strong></td>
-            <td>${a.Shares}</td>
-            <td>${mode}</td>
-          </tr>`;
-        }).join("");
+        const aBody = document.getElementById("auditBody");
+        if (!orderAudit.length) {
+          aBody.innerHTML = `<tr><td colspan="5" class="muted">No order audit entries recorded yet.</td></tr>`;
+        } else {
+          aBody.innerHTML = [...orderAudit].reverse().slice(0, 50).map(a => {
+            const mode = a.Audit?.mode || (a.Audit?.status ? `HTTP ${a.Audit.status}` : "LOGGED");
+            return `<tr>
+              <td>${a.Date}</td>
+              <td>${a.Side}</td>
+              <td><strong>${a.Symbol}</strong></td>
+              <td>${a.Shares}</td>
+              <td>${mode}</td>
+            </tr>`;
+          }).join("");
+        }
       }
+    }
+
+    async function pollLiveOnce() {
+      if (!cachedLedger) return;
+      const dot = document.getElementById("liveDot");
+      const statusText = document.getElementById("liveStatusText");
+      const token = document.getElementById("tokenInput").value.trim();
+      const openBook = cachedLedger.open_book || {};
+      const keys = Object.values(openBook).map(p => p.instrument_key).filter(Boolean);
+
+      try {
+        if (token) {
+          sessionStorage.setItem("upstox_live_token", token);
+          liveQuotes = await fetchUpstoxLiveLTP(token, keys);
+          dot.className = "dot live";
+          statusText.textContent = `Live Feed: Connected to Upstox API (${Object.keys(liveQuotes).length}/${keys.length} quotes @ ${getTimeIST()} IST)`;
+          renderLedger(cachedLedger, true);
+        } else {
+          const snap = await fetchRepoIntradaySnapshot();
+          if (snap && snap.quotes) {
+            liveQuotes = snap.quotes;
+            if (Array.isArray(snap.nav_points) && snap.nav_points.length) {
+              intradaySeries = snap.nav_points;
+            }
+            dot.className = "dot warn";
+            statusText.textContent = `Live Feed: Synced from repo snapshot (${snap.updated_ist || "N/A"})`;
+            renderLedger(cachedLedger, !Array.isArray(snap.nav_points));
+          } else {
+            dot.className = "dot warn";
+            statusText.textContent = "Live Feed: Paste Upstox Access Token to stream live quotes";
+          }
+        }
+      } catch (err) {
+        dot.className = "dot warn";
+        statusText.textContent = `Live Feed Error: ${err.message}`;
+      }
+    }
+
+    function startLiveLoop() {
+      if (liveTimer) clearInterval(liveTimer);
+      isLiveRunning = true;
+      const btn = document.getElementById("toggleLiveBtn");
+      btn.textContent = "Stop Live Feed";
+      btn.className = "danger";
+      pollLiveOnce();
+      const ms = Number(document.getElementById("pollInterval").value || 5000);
+      liveTimer = setInterval(pollLiveOnce, ms);
+    }
+
+    function stopLiveLoop() {
+      if (liveTimer) clearInterval(liveTimer);
+      liveTimer = null;
+      isLiveRunning = false;
+      const btn = document.getElementById("toggleLiveBtn");
+      btn.textContent = "Start Live Feed";
+      btn.className = "";
+      document.getElementById("liveDot").className = "dot";
+      document.getElementById("liveStatusText").textContent = "Live Feed: Paused";
     }
 
     async function refresh() {
       try {
         const data = await loadLedgerJson();
-        renderLedger(data);
+        renderLedger(data, false);
+        await pollLiveOnce();
       } catch (err) {
         document.getElementById("metaSub").textContent = `Error: ${err.message}`;
         document.getElementById("todayActivity").innerHTML =
@@ -709,6 +1013,24 @@
       renderActivityForDate(e.target.value);
     });
     document.getElementById("refreshBtn").addEventListener("click", refresh);
+    document.getElementById("toggleLiveBtn").addEventListener("click", () => {
+      if (isLiveRunning) stopLiveLoop();
+      else startLiveLoop();
+    });
+    document.getElementById("pollInterval").addEventListener("change", () => {
+      if (isLiveRunning) startLiveLoop();
+    });
+    document.getElementById("clearIntradayBtn").addEventListener("click", () => {
+      intradaySeries = [];
+      saveIntraday();
+      if (cachedLedger) renderLedger(cachedLedger, false);
+    });
+
+    const savedToken = sessionStorage.getItem("upstox_live_token");
+    if (savedToken) {
+      document.getElementById("tokenInput").value = savedToken;
+    }
+    loadSavedIntraday();
     refresh();
   </script>
 </body>
