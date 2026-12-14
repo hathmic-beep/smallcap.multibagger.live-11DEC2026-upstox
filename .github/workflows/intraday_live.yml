@@ -1,0 +1,42 @@
+name: Update Intraday Live Quotes
+
+on:
+  schedule:
+    # Runs every 15 minutes during NSE market hours (03:45 to 10:00 UTC = 09:15 to 15:30 IST, Mon-Fri)
+    - cron: "*/15 3-10 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: intraday-live-quotes
+  cancel-in-progress: true
+
+jobs:
+  fetch-intraday:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch live Upstox LTP & update intraday JSON
+        env:
+          UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
+        run: python update_intraday_quotes.py
+
+      - name: Commit and push intraday snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add upstox_intraday_live.json
+          git diff --staged --quiet || git commit -m "chore: update intraday live NAV snapshot"
+          git push
