@@ -1,0 +1,2 @@
+Ticker,BuyDate,SellDate,DaysHeld,BuyPx,SellPx,NetPnL,ReturnPct,Multiple,Reason
+CUPID,2026-11-30,2026-12-30,30,419.95,292.05,-320034.01,-30.82,0.69,25% Trailing Stop

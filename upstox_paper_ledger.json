@@ -1,23 +1,14 @@
 {
   "starting_capital": 30000000.0,
-  "cash_balance": 11386035.0,
+  "cash_balance": 12104393.8,
   "open_book": {
-    "CUPID": {
-      "instrument_key": "NSE_EQ|INE509F01029",
-      "shares": 2466,
-      "buy_date": "2026-11-30",
-      "buy_px": 419.95,
-      "high_watermark": 470.1,
-      "last_px": 379.3,
-      "total_cost": 1038392.8110899999
-    },
     "ANANDRATHI": {
       "instrument_key": "NSE_EQ|INE463V01026",
       "shares": 735,
       "buy_date": "2026-11-30",
       "buy_px": 2440.0,
       "high_watermark": 2540.0,
-      "last_px": 2485.0,
+      "last_px": 2465.0,
       "total_cost": 1798242.18
     },
     "SANSERA": {
@@ -25,8 +16,8 @@
       "shares": 239,
       "buy_date": "2026-11-30",
       "buy_px": 4871.1,
-      "high_watermark": 5413.1,
-      "last_px": 5266.3,
+      "high_watermark": 5511.5,
+      "last_px": 5511.5,
       "total_cost": 1167336.22083
     },
     "WELSPUNLIV": {
@@ -35,7 +26,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 286.78,
       "high_watermark": 292.3,
-      "last_px": 267.45,
+      "last_px": 269.6,
       "total_cost": 701344.9523339999
     },
     "SAILIFE": {
@@ -44,7 +35,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 1827.6,
       "high_watermark": 2250.6,
-      "last_px": 2240.0,
+      "last_px": 2230.0,
       "total_cost": 758669.2912799999
     },
     "GLAND": {
@@ -53,7 +44,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 3468.8,
       "high_watermark": 3506.8,
-      "last_px": 3325.1,
+      "last_px": 3370.9,
       "total_cost": 1342571.98336
     },
     "ACMESOLAR": {
@@ -62,7 +53,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 433.8,
       "high_watermark": 433.8,
-      "last_px": 404.15,
+      "last_px": 410.55,
       "total_cost": 1282295.2744800001
     },
     "SONACOMS": {
@@ -70,8 +61,8 @@
       "shares": 1660,
       "buy_date": "2026-11-30",
       "buy_px": 918.9,
-      "high_watermark": 1010.0,
-      "last_px": 1010.0,
+      "high_watermark": 1034.0,
+      "last_px": 1034.0,
       "total_cost": 1529492.5097999999
     },
     "SYRMA": {
@@ -79,8 +70,8 @@
       "shares": 419,
       "buy_date": "2026-11-30",
       "buy_px": 1610.9,
-      "high_watermark": 1708.5,
-      "last_px": 1622.0,
+      "high_watermark": 1709.0,
+      "last_px": 1709.0,
       "total_cost": 676789.5111700001
     },
     "EMCURE": {
@@ -89,7 +80,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 2323.1,
       "high_watermark": 2352.3,
-      "last_px": 2220.1,
+      "last_px": 2211.4,
       "total_cost": 787327.8610599999
     },
     "INOXINDIA": {
@@ -98,7 +89,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 2217.6,
       "high_watermark": 2727.6,
-      "last_px": 2686.6,
+      "last_px": 2613.2,
       "total_cost": 682641.3686399999
     },
     "ACUTAAS": {
@@ -107,7 +98,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 4085.0,
       "high_watermark": 4540.0,
-      "last_px": 4468.3,
+      "last_px": 4200.0,
       "total_cost": 1011719.2864999999
     },
     "NAVINFLUOR": {
@@ -116,7 +107,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 10390.5,
       "high_watermark": 12090.0,
-      "last_px": 11730.0,
+      "last_px": 11665.0,
       "total_cost": 823065.7936499999
     },
     "CRAFTSMAN": {
@@ -124,8 +115,8 @@
       "shares": 88,
       "buy_date": "2026-11-30",
       "buy_px": 12150.0,
-      "high_watermark": 13641.0,
-      "last_px": 13641.0,
+      "high_watermark": 14193.0,
+      "last_px": 14193.0,
       "total_cost": 1072086.8399999999
     },
     "PTCIL": {
@@ -134,7 +125,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 25410.0,
       "high_watermark": 27625.0,
-      "last_px": 24675.0,
+      "last_px": 25705.0,
       "total_cost": 1197494.5289999999
     },
     "AETHER": {
@@ -142,8 +133,8 @@
       "shares": 308,
       "buy_date": "2026-11-30",
       "buy_px": 1789.0,
-      "high_watermark": 2097.0,
-      "last_px": 2097.0,
+      "high_watermark": 2150.0,
+      "last_px": 2150.0,
       "total_cost": 552499.7324
     },
     "HONASA": {
@@ -152,7 +143,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 531.9,
       "high_watermark": 576.35,
-      "last_px": 565.5,
+      "last_px": 572.95,
       "total_cost": 703470.35547
     },
     "GABRIEL": {
@@ -160,8 +151,8 @@
       "shares": 202,
       "buy_date": "2026-11-30",
       "buy_px": 1518.2,
-      "high_watermark": 1520.7,
-      "last_px": 1480.7,
+      "high_watermark": 1531.4,
+      "last_px": 1531.4,
       "total_cost": 307504.42628
     },
     "ATHERENERG": {
@@ -170,7 +161,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 2002.8,
       "high_watermark": 2205.0,
-      "last_px": 2160.0,
+      "last_px": 2100.0,
       "total_cost": 572339.1546
     },
     "PVRINOX": {
@@ -179,11 +170,24 @@
       "buy_date": "2026-11-30",
       "buy_px": 1645.1,
       "high_watermark": 1740.1,
-      "last_px": 1577.5,
+      "last_px": 1616.3,
       "total_cost": 608680.91313
     }
   },
-  "closed_trades": [],
+  "closed_trades": [
+    {
+      "Ticker": "CUPID",
+      "BuyDate": "2026-11-30",
+      "SellDate": "2026-12-30",
+      "DaysHeld": 30,
+      "BuyPx": 419.95,
+      "SellPx": 292.05,
+      "NetPnL": -320034.01,
+      "ReturnPct": -30.82,
+      "Multiple": 0.69,
+      "Reason": "25% Trailing Stop"
+    }
+  ],
   "nav_history": [
     {
       "Date": "2025-10-07",
@@ -2616,6 +2620,14 @@
       "Invested": 19285508.35,
       "Positions": 20,
       "BreadthPct": 37.19
+    },
+    {
+      "Date": "2026-12-30",
+      "NAV": 30646109.65,
+      "Cash": 12104393.8,
+      "Invested": 18541715.85,
+      "Positions": 19,
+      "BreadthPct": 36.36
     }
   ],
   "order_audit": [
@@ -3078,9 +3090,32 @@
           "slice": true
         }
       }
+    },
+    {
+      "Date": "2026-12-30",
+      "Symbol": "CUPID",
+      "Side": "SELL",
+      "Shares": 2466,
+      "Audit": {
+        "mode": "DRY_RUN",
+        "payload": {
+          "quantity": 2466,
+          "product": "D",
+          "validity": "DAY",
+          "price": 0,
+          "tag": "smallcap_multibagger",
+          "instrument_token": "NSE_EQ|INE509F01029",
+          "order_type": "MARKET",
+          "transaction_type": "SELL",
+          "disclosed_quantity": 0,
+          "trigger_price": 0,
+          "is_amo": false,
+          "slice": true
+        }
+      }
     }
   ],
-  "cumulative_turnover": 18563842.62,
+  "cumulative_turnover": 19284037.92,
   "circuit_holds": 0,
-  "last_run_date": "2026-12-29"
+  "last_run_date": "2026-12-30"
 }
