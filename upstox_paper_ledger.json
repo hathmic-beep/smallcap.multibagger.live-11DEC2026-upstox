@@ -8,7 +8,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 2440.0,
       "high_watermark": 2540.0,
-      "last_px": 2465.0,
+      "last_px": 2490.0,
       "total_cost": 1798242.18
     },
     "SANSERA": {
@@ -17,7 +17,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 4871.1,
       "high_watermark": 5511.5,
-      "last_px": 5511.5,
+      "last_px": 5486.9,
       "total_cost": 1167336.22083
     },
     "WELSPUNLIV": {
@@ -26,7 +26,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 286.78,
       "high_watermark": 292.3,
-      "last_px": 269.6,
+      "last_px": 271.65,
       "total_cost": 701344.9523339999
     },
     "SAILIFE": {
@@ -35,7 +35,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 1827.6,
       "high_watermark": 2250.6,
-      "last_px": 2230.0,
+      "last_px": 2186.3,
       "total_cost": 758669.2912799999
     },
     "GLAND": {
@@ -44,7 +44,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 3468.8,
       "high_watermark": 3506.8,
-      "last_px": 3370.9,
+      "last_px": 3377.0,
       "total_cost": 1342571.98336
     },
     "ACMESOLAR": {
@@ -53,7 +53,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 433.8,
       "high_watermark": 433.8,
-      "last_px": 410.55,
+      "last_px": 409.35,
       "total_cost": 1282295.2744800001
     },
     "SONACOMS": {
@@ -71,7 +71,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 1610.9,
       "high_watermark": 1709.0,
-      "last_px": 1709.0,
+      "last_px": 1651.5,
       "total_cost": 676789.5111700001
     },
     "EMCURE": {
@@ -80,7 +80,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 2323.1,
       "high_watermark": 2352.3,
-      "last_px": 2211.4,
+      "last_px": 2201.9,
       "total_cost": 787327.8610599999
     },
     "INOXINDIA": {
@@ -89,7 +89,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 2217.6,
       "high_watermark": 2727.6,
-      "last_px": 2613.2,
+      "last_px": 2658.8,
       "total_cost": 682641.3686399999
     },
     "ACUTAAS": {
@@ -98,7 +98,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 4085.0,
       "high_watermark": 4540.0,
-      "last_px": 4200.0,
+      "last_px": 4255.0,
       "total_cost": 1011719.2864999999
     },
     "NAVINFLUOR": {
@@ -107,7 +107,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 10390.5,
       "high_watermark": 12090.0,
-      "last_px": 11665.0,
+      "last_px": 11193.0,
       "total_cost": 823065.7936499999
     },
     "CRAFTSMAN": {
@@ -116,7 +116,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 12150.0,
       "high_watermark": 14193.0,
-      "last_px": 14193.0,
+      "last_px": 14001.0,
       "total_cost": 1072086.8399999999
     },
     "PTCIL": {
@@ -125,7 +125,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 25410.0,
       "high_watermark": 27625.0,
-      "last_px": 25705.0,
+      "last_px": 25670.0,
       "total_cost": 1197494.5289999999
     },
     "AETHER": {
@@ -134,7 +134,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 1789.0,
       "high_watermark": 2150.0,
-      "last_px": 2150.0,
+      "last_px": 2109.7,
       "total_cost": 552499.7324
     },
     "HONASA": {
@@ -142,8 +142,8 @@
       "shares": 1319,
       "buy_date": "2026-11-30",
       "buy_px": 531.9,
-      "high_watermark": 576.35,
-      "last_px": 572.95,
+      "high_watermark": 582.0,
+      "last_px": 582.0,
       "total_cost": 703470.35547
     },
     "GABRIEL": {
@@ -151,8 +151,8 @@
       "shares": 202,
       "buy_date": "2026-11-30",
       "buy_px": 1518.2,
-      "high_watermark": 1531.4,
-      "last_px": 1531.4,
+      "high_watermark": 1545.4,
+      "last_px": 1545.4,
       "total_cost": 307504.42628
     },
     "ATHERENERG": {
@@ -161,7 +161,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 2002.8,
       "high_watermark": 2205.0,
-      "last_px": 2100.0,
+      "last_px": 2097.7,
       "total_cost": 572339.1546
     },
     "PVRINOX": {
@@ -170,7 +170,7 @@
       "buy_date": "2026-11-30",
       "buy_px": 1645.1,
       "high_watermark": 1740.1,
-      "last_px": 1616.3,
+      "last_px": 1607.5,
       "total_cost": 608680.91313
     }
   },
@@ -2628,6 +2628,14 @@
       "Invested": 18541715.85,
       "Positions": 19,
       "BreadthPct": 36.36
+    },
+    {
+      "Date": "2026-12-31",
+      "NAV": 30587231.95,
+      "Cash": 12104393.8,
+      "Invested": 18482838.15,
+      "Positions": 19,
+      "BreadthPct": 37.6
     }
   ],
   "order_audit": [
@@ -3117,5 +3125,5 @@
   ],
   "cumulative_turnover": 19284037.92,
   "circuit_holds": 0,
-  "last_run_date": "2026-12-30"
+  "last_run_date": "2026-12-31"
 }
